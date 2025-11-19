@@ -31,8 +31,8 @@ alias toupper='tr [:lower:] [:upper:]'
 # http
 alias body='curl -s'
 alias get='curl -s -D -'
-alias urlencode='python -c "import sys,urllib;sys.stdout.write(urllib.quote_plus(sys.stdin.read()))"'
-alias urldecode='python -c "import sys,urllib;sys.stdout.write(urllib.unquote_plus(sys.stdin.read()))"'
+alias urlencode='python -c "import sys,urllib.parse;sys.stdout.write(urllib.parse.quote_plus(sys.stdin.read()))"'
+alias urldecode='python -c "import sys,urllib.parse;sys.stdout.write(urllib.parse.unquote_plus(sys.stdin.read()))"'
 
 # visualization
 alias freq='sort | uniq -c | graph'
