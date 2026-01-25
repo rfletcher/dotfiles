@@ -76,12 +76,18 @@ fi
 
 PROMPT_COMMAND=set_vars
 
+if [[ "$KUBERNETES_SERVICE_HOST" != "" ]]; then
+  PROMPT_HOST="(k8s)"
+else
+  PROMPT_HOST='\h'
+fi
+
 ##
 # set the prompt
 #
 export PS1="\
 ${PREFIX}\
-\[$(color ${C_HOST})\]\h\
+\[$(color ${C_HOST})\]$PROMPT_HOST\
 \[$(color ${C_COLON})\]:\
 \[\$(color \$(get_pwd_color))\]\w\
 \[$(color ${C_BRANCH})\]${GIT_PS1}\
