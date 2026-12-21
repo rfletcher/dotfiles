@@ -30,6 +30,11 @@ if which kubectl-krew &>/dev/null; then
   export PATH="${PATH}:${HOME}/.krew/bin"
 fi
 
+# mise
+if which mise &>/dev/null; then
+  eval "$(mise activate bash)"
+fi
+
 # pyenv
 if which pyenv &>/dev/null; then
   eval "$(pyenv init - bash)"
