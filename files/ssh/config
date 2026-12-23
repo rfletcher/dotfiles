@@ -3,4 +3,6 @@ EscapeChar ~
 Host *
   UserKnownHostsFile /dev/null
   StrictHostKeyChecking no
+
+Host *.dev.lan mac* node* pinode*
   RemoteForward 52698 localhost:52698
