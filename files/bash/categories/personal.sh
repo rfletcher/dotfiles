@@ -2,6 +2,17 @@
 # env. settings for personal machines
 #
 
+# env. variables ------------------------------------------------------------
+
+export FH_HOME=~/Code/farmhouse
+
+# aliases --------------------------------------------------------------
+
+alias fh="$FH_HOME"/target/build/cli/fh/bin/fh
+alias fhsh=fh-shell
+
+# functions ------------------------------------------------------------
+
 function fh-shell() {
   # get the name of a random shell pod
   local POD="$(kubectl -n shell get pods -o name | shuf | head -1)"
