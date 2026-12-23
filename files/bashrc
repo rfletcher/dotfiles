@@ -27,7 +27,7 @@ done
 # other ENV variables -------------------------------------------------------
 
 export HOST_CATEGORIES=( personal )
-export HOSTS_PERSONAL=( wire )
+export HOSTS_PERSONAL=( mac1 wire )
 
 # bash history --------------------------------------------------------------
 
